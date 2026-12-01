@@ -5,10 +5,11 @@
 ## Install
 
 ```sh
-brew install --cask benlite0/tempo/tempo
+brew tap benlite0/tempo
+brew install --cask tempo
 ```
 
-Homebrew asks you to trust this tap the first time. Update with `brew upgrade --cask tempo`, and remove with `brew uninstall --cask tempo` (add `--zap` to also delete Tempo's settings, caches and history; your music folder is never touched).
+`brew tap` adds this tap (Homebrew asks you to trust it once); after that `tempo` refers to this cask. If another tap you use also has a `tempo`, install with the full name: `brew install --cask benlite0/tempo/tempo`. Update with `brew upgrade --cask tempo`, and remove with `brew uninstall --cask tempo` (add `--zap` to also delete Tempo's settings, caches and history; your music folder is never touched).
 
 Tempo isn't notarized by Apple yet, so the first launch of each version needs **System Settings → Privacy & Security → Open Anyway**.
 
