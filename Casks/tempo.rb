@@ -1,6 +1,6 @@
 cask "tempo" do
-  version "0.1.13"
-  sha256 "2d04ff81db1fcb77e24b3b37aa2c85d4afbd50d95739542a60eda1b33f7e769c"
+  version "0.1.14"
+  sha256 "3eaebecdebe3d6272feddc9d95638944a428efbdf69ca0e2eb1db2a37838f910"
 
   url "https://github.com/BenLite0/tempo-player/releases/download/v#{version}/Tempo_#{version}_universal.dmg"
   name "Tempo"
